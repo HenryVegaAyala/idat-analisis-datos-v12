@@ -7,11 +7,7 @@ plt.style.use("seaborn-v0_8-whitegrid")
 df = pd.read_csv('sueldos.csv')
 
 # Crear el gráfico de barras
-bars = plt.bar(
-    df["nombre"],
-    df["sueldo"],
-    color=["#ffcce6", "red", "green"],
-)
+bars = plt.bar(df["nombre"], df["sueldo"], color=["#ffcce6", "red", "green"])
 plt.title("Sueldos de Empleados")
 plt.xlabel("Nombre")
 plt.ylabel("Sueldo")
